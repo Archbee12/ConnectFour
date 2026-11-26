@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "WBoS2fWhzUE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\debbi\\Documents\\BYUI\\cse325\\ConnectFour\\connectfour\\ConnectFour.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\debbi\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.3\\microsoft.aspnetcore.app.internal.assets.10.0.3.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.",
+      "projectPath": "C:\\Users\\debbi\\Documents\\BYUI\\cse325\\ConnectFour\\connectfour\\ConnectFour.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\debbi\\Documents\\BYUI\\cse325\\ConnectFour\\connectfour\\ConnectFour.csproj",
+      "targetGraphs": []
+    }
+  ]
+}
